@@ -1,11 +1,12 @@
 {
     "name": "Nuno Coração",
     "image" : "img/avatar.jpg",
-    "bio": "Principal Product Manager @ Docker",
+    "bio": "Principal Product Manager @ Elastic",
     "social": [
         { "email": "mailto:nuno@n9o.xyz" },
         { "linkedin": "https://linkedin.com/in/nunocoracao" },
         { "x-twitter": "https://twitter.com/nunocoracao" },
+        { "bluesky": "https://bsky.app/profile/nuno.bsky.social" },
         { "github": "https://github.com/nunocoracao" },
         { "instagram": "https://instagram.com/nunocoracao" },
         { "goodreads": "http://goodreads.com/nunocoracao" }
