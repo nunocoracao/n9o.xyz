@@ -41,10 +41,11 @@ smartTOCHideUnfocusedChildren = false
   showRecent = true
   showRecentItems = 18
   # Highlights: top N posts by age-adjusted score = views / age_days^exponent.
-  # Exponent 0 = plain all-time views, 1 = views per day. Around 0.8 keeps the
-  # evergreen hits on top while letting a strong new post earn a slot.
+  # Exponent 0 = plain all-time views, 1 = views per day. Views grow with
+  # roughly age^0.5, so anything well above that favours recent posts; 1.0
+  # ranks by views per day so a new post with a decent start earns a slot.
   highlightsCount = 6
-  highlightsAgeExponent = 0.6
+  highlightsAgeExponent = 1.0
   showMoreLink = true
   showMoreLinkDest = '/posts'
   cardView = true
