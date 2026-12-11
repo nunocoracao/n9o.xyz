@@ -27,6 +27,12 @@
   pageRef = "music"
   weight = 50
 
+[[main]]
+  identifier = "stories"
+  name = "Historias"
+  url = "https://stories.n9o.xyz"
+  weight = 45
+
 # -- Footer Menu --
 
 [[footer]]

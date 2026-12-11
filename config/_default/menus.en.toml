@@ -37,6 +37,12 @@
   pageRef = "music"
   weight = 50
 
+[[main]]
+  identifier = "stories"
+  name = "Stories"
+  url = "https://stories.n9o.xyz"
+  weight = 45
+
 #[[main]]
 #  name = "Recs"
 #  pageRef = "recs"
