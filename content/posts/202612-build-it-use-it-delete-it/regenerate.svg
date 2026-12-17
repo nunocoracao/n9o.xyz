@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" class="bud1" style="width:100%;height:auto" aria-hidden="true" focusable="false">
+<style>
+.bud1-a{fill:currentColor;fill-opacity:.4;animation:bud1-life ease-in-out infinite}
+.bud1-t{fill:currentColor;fill-opacity:.75;font:600 13px system-ui,sans-serif;text-anchor:middle}
+.bud1-k{fill:none;stroke:rgb(var(--color-primary-500, 74, 158, 240));stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.bud1-l{fill:none;stroke:rgb(var(--color-secondary-500, 240, 112, 90));stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+@keyframes bud1-life{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(1)}80%{opacity:0;transform:scale(.6)}100%{opacity:0;transform:scale(.6)}}
+@media (prefers-reduced-motion:reduce){.bud1 *{animation:none!important}}
+</style>
+<rect class="bud1-a" x="30" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:5.62s;animation-delay:-1.21s"/>
+<rect class="bud1-a" x="92" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:7.25s;animation-delay:-0.58s"/>
+<rect class="bud1-a" x="154" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:6.68s;animation-delay:-2.93s"/>
+<rect class="bud1-a" x="216" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.29s;animation-delay:-4.06s"/>
+<rect class="bud1-a" x="278" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.19s;animation-delay:-3.47s"/>
+<rect class="bud1-a" x="340" y="28" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.35s;animation-delay:-0.73s"/>
+<rect class="bud1-a" x="30" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:6.12s;animation-delay:-6.61s"/>
+<rect class="bud1-a" x="92" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.62s;animation-delay:-1.79s"/>
+<rect class="bud1-a" x="154" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:7.14s;animation-delay:-7.58s"/>
+<rect class="bud1-a" x="216" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:6.89s;animation-delay:-3.17s"/>
+<rect class="bud1-a" x="278" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:8.88s;animation-delay:-0.37s"/>
+<rect class="bud1-a" x="340" y="88" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:8.29s;animation-delay:-2.32s"/>
+<rect class="bud1-a" x="30" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.72s;animation-delay:-0.94s"/>
+<rect class="bud1-a" x="92" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:5.54s;animation-delay:-6.53s"/>
+<rect class="bud1-a" x="154" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.9s;animation-delay:-4.65s"/>
+<rect class="bud1-a" x="216" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:7.19s;animation-delay:-2.98s"/>
+<rect class="bud1-a" x="278" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:6.74s;animation-delay:-0.5s"/>
+<rect class="bud1-a" x="340" y="148" width="40" height="40" rx="9" style="transform-box:fill-box;transform-origin:center;animation-duration:4.3s;animation-delay:-1.65s"/>
+<text class="bud1-t" x="205" y="236">build it, use it, delete it</text>
+<path d="M430 16V244" stroke="currentColor" stroke-opacity=".45" stroke-width="2" stroke-dasharray="5 7" stroke-linecap="round"/>
+<g class="bud1-k">
+<path d="M520 62L486 100M520 62L554 100M494 112H546" stroke-opacity=".5" stroke-width="1.5"/>
+<g transform="translate(520 64) scale(.55)"><circle cx="0" cy="-30" r="10"/><path d="M-20 0a20 20 0 0 1 40 0"/></g>
+<g transform="translate(480 124) scale(.55)"><circle cx="0" cy="-30" r="10"/><path d="M-20 0a20 20 0 0 1 40 0"/></g>
+<g transform="translate(560 124) scale(.55)"><circle cx="0" cy="-30" r="10"/><path d="M-20 0a20 20 0 0 1 40 0"/></g>
+</g>
+<text class="bud1-t" x="520" y="150">other people</text>
+<g class="bud1-l" transform="translate(650 62)"><rect x="-22" y="0" width="44" height="36" rx="6"/><path d="M-13 0v-12a13 13 0 0 1 26 0v12"/><circle cx="0" cy="16" r="3.5"/><path d="M0 19.5v7"/></g>
+<text class="bud1-t" x="650" y="126">what you</text><text class="bud1-t" x="650" y="143">can't copy</text>
+<text class="bud1-t" x="580" y="236">still there tomorrow</text>
+</svg>
