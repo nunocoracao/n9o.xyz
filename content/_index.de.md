@@ -1,4 +1,5 @@
 ---
+heroLead: "Ich baue Dinge mit KI und schreibe darüber, was dabei passiert."
 ---
 
 <!--center>

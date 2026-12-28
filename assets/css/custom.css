@@ -315,3 +315,95 @@ td {
     0% { background-position: 200% 0; }
     100% { background-position: -200% 0; }
 }
+
+/* Highlights bento. Text sits on the image, so tiles stay dark in both modes. */
+.highlights-bento {
+    display: grid;
+    gap: 0.875rem;
+    grid-auto-rows: 17rem;
+}
+
+.highlights-tile {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    color: #fff;
+    background: rgb(var(--color-neutral-900));
+}
+
+/* The image stops short of the bottom so its subject clears the title. */
+.highlights-tile-img {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: -1;
+    width: 100%;
+    height: calc(100% - 3.5rem);
+    margin: 0;
+    object-fit: cover;
+}
+
+.highlights-tile-text {
+    width: 100%;
+    padding: 3rem 1.25rem 1.1rem;
+    background: linear-gradient(to top, rgb(var(--color-neutral-900)) 3.5rem, rgba(var(--color-neutral-900), 0.75) 65%, transparent);
+}
+
+.highlights-tile h3 {
+    font-size: 1.375rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+}
+
+.highlights-tile a::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.highlights-tile a:hover {
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--color-primary-500));
+    text-underline-offset: 0.15em;
+}
+
+.highlights-tile:focus-within {
+    outline: 3px solid rgb(var(--color-primary-500));
+    outline-offset: 2px;
+}
+
+.highlights-tile p {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+@media (min-width: 853px) {
+    .highlights-bento {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .highlights-bento > :nth-child(1) {
+        grid-area: span 2 / span 2;
+    }
+
+    .highlights-bento > :nth-child(1) h3 {
+        font-size: 2.25rem;
+    }
+
+    .highlights-bento > :nth-child(n + 4) {
+        grid-column: span 2;
+    }
+
+    .highlights-bento > :nth-child(2) h3,
+    .highlights-bento > :nth-child(3) h3 {
+        font-size: 1.2rem;
+    }
+}

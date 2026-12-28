@@ -29,7 +29,7 @@
     data-count="{{ $count }}"
     data-age-exponent="{{ $ageExponent }}">
     <h2 class="mt-8 text-2xl font-extrabold mb-10">{{ i18n "highlights" | default "Highlights" }}</h2>
-    <div id="highlights-grid" class="w-full grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+    <div id="highlights-grid" class="highlights-bento">
       {{ range seq $skeletonCount }}
         <div class="highlights-skeleton" aria-hidden="true">
           <div class="highlights-skeleton-img"></div>
@@ -53,8 +53,28 @@
           {{ $path = replace $path (print "." .Lang ".md") ".md" }}
         {{ end }}
         {{ $docId := printf "views_%s" (replace $path "/" "-") }}
-        <div data-doc-id="{{ $docId }}" data-date="{{ $page.Date.Format "2006-01-02" }}">
-          {{ partial "article-link/card.html" $page }}
+        <div class="highlights-tile" data-doc-id="{{ $docId }}" data-date="{{ $page.Date.Format "2006-01-02" }}">
+          {{ $feature := partial "functions/feature-resource.html" $page }}
+          {{ with $feature.resource }}
+            {{ $image := partial "functions/responsive-image.html" (dict "resource" . "widths" (slice 480 800 1200)) }}
+            <img
+              class="nozoom highlights-tile-img"
+              src="{{ $image.src }}"
+              {{ with $image.srcset }}srcset="{{ . }}" sizes="(min-width: 853px) 520px, 90vw"{{ end }}
+              alt=""
+              loading="lazy"
+              decoding="async">
+          {{ end }}
+          <div class="highlights-tile-text">
+            <h3>
+              {{ with $page.Params.externalUrl }}
+                <a href="{{ . }}" target="_blank" rel="external" data-new-tab-note="{{ i18n "article.opens_new_tab" }}">{{ $page.Title | emojify }}</a>
+              {{ else }}
+                <a href="{{ $page.RelPermalink }}">{{ $page.Title | emojify }}</a>
+              {{ end }}
+            </h3>
+            <p><span id="{{ $docId }}"></span> {{ partial "icon.html" "eye" }}</p>
+          </div>
         </div>
       {{ end }}
     {{ end }}
