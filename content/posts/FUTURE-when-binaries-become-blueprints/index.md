@@ -4,7 +4,7 @@ summary: "A working draft about REA, reverse engineering, and what changes when 
 description: ""
 categories: []
 tags: [software, ai, reverse-engineering]
-date: 2029-08-11
+date: 2028-08-11
 draft: true
 ---
 

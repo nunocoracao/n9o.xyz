@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" class="bud2" style="width:100%;height:auto" aria-hidden="true" focusable="false">
+<style>
+.bud2-a{fill:currentColor;fill-opacity:.4;transform-box:fill-box;transform-origin:center;animation:bud2-life ease-in-out infinite}
+.bud2-t{fill:currentColor;fill-opacity:.85;font:600 15px system-ui,sans-serif;text-anchor:middle}
+.bud2-p{fill:rgb(var(--color-primary-500, 74, 158, 240));fill-opacity:.14;stroke:rgb(var(--color-primary-500, 74, 158, 240));stroke-width:2}
+.bud2-s{fill:rgb(var(--color-secondary-500, 240, 112, 90));fill-opacity:.18;stroke:rgb(var(--color-secondary-500, 240, 112, 90));stroke-width:2.5}
+@keyframes bud2-life{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(1)}80%{opacity:0;transform:scale(.6)}100%{opacity:0;transform:scale(.6)}}
+@media (prefers-reduced-motion:reduce){.bud2 *{animation:none!important}}
+</style>
+<rect class="bud2-a" x="40" y="24" width="40" height="40" rx="9" style="animation-duration:5.22s;animation-delay:-0.54s"/>
+<rect class="bud2-a" x="100" y="24" width="40" height="40" rx="9" style="animation-duration:5.90s;animation-delay:-0.91s"/>
+<rect class="bud2-a" x="160" y="24" width="40" height="40" rx="9" style="animation-duration:4.49s;animation-delay:-1.80s"/>
+<rect class="bud2-a" x="220" y="24" width="40" height="40" rx="9" style="animation-duration:8.15s;animation-delay:-6.52s"/>
+<rect class="bud2-a" x="280" y="24" width="40" height="40" rx="9" style="animation-duration:7.49s;animation-delay:-1.66s"/>
+<rect class="bud2-a" x="340" y="24" width="40" height="40" rx="9" style="animation-duration:6.51s;animation-delay:-1.80s"/>
+<rect class="bud2-a" x="400" y="24" width="40" height="40" rx="9" style="animation-duration:4.94s;animation-delay:-0.52s"/>
+<rect class="bud2-a" x="460" y="24" width="40" height="40" rx="9" style="animation-duration:5.12s;animation-delay:-4.75s"/>
+<rect class="bud2-a" x="520" y="24" width="40" height="40" rx="9" style="animation-duration:7.76s;animation-delay:-6.26s"/>
+<rect class="bud2-a" x="580" y="24" width="40" height="40" rx="9" style="animation-duration:7.64s;animation-delay:-1.48s"/>
+<rect class="bud2-a" x="640" y="24" width="40" height="40" rx="9" style="animation-duration:5.53s;animation-delay:-3.47s"/>
+<rect class="bud2-p" x="40" y="92" width="640" height="44" rx="10"/><text class="bud2-t" x="360" y="119">working together</text>
+<rect class="bud2-p" x="40" y="148" width="640" height="44" rx="10"/><text class="bud2-t" x="360" y="175">trust</text>
+<rect class="bud2-p" x="40" y="204" width="640" height="44" rx="10"/><text class="bud2-t" x="360" y="231">upkeep</text>
+<rect class="bud2-s" x="40" y="260" width="640" height="44" rx="10"/><text class="bud2-t" x="360" y="287">your data</text>
+</svg>

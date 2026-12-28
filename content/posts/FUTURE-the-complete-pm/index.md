@@ -5,7 +5,7 @@ summary: "tbd"
 categories: []
 tags: []
 # externalUrl: ""
-date: 2029-05-26
+date: 2028-05-26
 draft: true
 series: ["The Complete PM"]
 series_order: 1

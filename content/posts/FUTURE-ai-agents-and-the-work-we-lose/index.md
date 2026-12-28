@@ -4,7 +4,7 @@ summary: "Working outline for a personal essay about AI agents, useful delegatio
 description: "Research notes and an author-led outline on what we gain and may lose when AI agents take over work."
 categories: ["AI", "Work"]
 tags: ["ai", "agents", "work", "automation", "skills"]
-date: 2026-11-14
+date: 2028-11-14
 draft: true
 ---
 

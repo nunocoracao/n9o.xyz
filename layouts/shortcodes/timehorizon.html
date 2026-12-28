@@ -1,0 +1,111 @@
+{{- /* Interactive chart: METR time horizon 1.1, best model at each release since 2022. Data: https://metr.org/assets/benchmark_results_1_1.yaml */ -}}
+<figure class="thz not-prose" id="thz-{{ .Ordinal }}">
+<style>
+.thz{--c:rgb(var(--color-primary-500,74,158,240));margin:2rem 0}
+.thz-top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;justify-content:space-between;align-items:flex-end;margin-bottom:.75rem}
+.thz-val{font-size:2rem;line-height:1.15;font-weight:700}
+.thz-who{font-size:1rem;font-weight:600}
+.thz-rng{font-size:.85rem;opacity:.75;min-height:1.3em}
+.thz-sw{display:inline-flex;border:1px solid currentColor;border-radius:.5rem;overflow:hidden}
+.thz-sw button{font-size:.85rem;padding:.45rem .8rem;background:none;color:inherit;cursor:pointer}
+.thz-sw button[aria-pressed=true]{background:rgb(var(--color-primary-600,40,110,190));color:#fff}
+.thz-plot{touch-action:pan-y;cursor:crosshair;border-radius:.5rem}
+.thz-plot:focus-visible{outline:2px solid var(--c);outline-offset:4px}
+.thz-plot svg{display:block;width:100%}
+.thz-plot text{font-size:13px;fill:currentColor;fill-opacity:.8}
+.thz-plot .n{font-weight:600;fill-opacity:1}
+.thz figcaption{font-size:.875rem;opacity:.8;margin-top:.75rem}
+.thz details{font-size:.875rem;margin-top:.5rem}
+.thz summary{cursor:pointer}
+.thz table{width:100%;margin-top:.5rem;border-collapse:collapse;text-align:left}
+.thz td,.thz th{padding:.25rem .5rem .25rem 0;border-bottom:1px solid rgba(128,128,128,.25)}
+</style>
+<div class="thz-ui" hidden>
+<div class="thz-top">
+<div aria-live="polite"><div class="thz-who"></div><div class="thz-val"></div><div class="thz-rng"></div></div>
+<div class="thz-sw" role="group" aria-label="Chart scale"><button type="button" data-s="lin" aria-pressed="true">Hours</button><button type="button" data-s="log" aria-pressed="false">Zoom in on the early years</button></div>
+</div>
+<div class="thz-plot" tabindex="0" role="group" aria-label="Chart of the longest software task the best AI model finishes half of the time, 2022 to 2026. Use the left and right arrow keys to move between models."></div>
+</div>
+{{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+<details><summary>See the numbers</summary>
+<table><thead><tr><th>Released</th><th>Model</th><th>Task length</th><th>95% range</th></tr></thead><tbody>
+<tr><td>Mar 2022</td><td>GPT-3.5</td><td>36 seconds</td><td>16 seconds to 1 minute</td></tr>
+<tr><td>Mar 2023</td><td>GPT-4</td><td>4 minutes</td><td>2 minutes to 8 minutes</td></tr>
+<tr><td>Nov 2023</td><td>GPT-4 Turbo</td><td>4 minutes</td><td>2 minutes to 8 minutes</td></tr>
+<tr><td>May 2024</td><td>GPT-4o</td><td>7 minutes</td><td>4 minutes to 13 minutes</td></tr>
+<tr><td>Jun 2024</td><td>Claude 3.5 Sonnet</td><td>11 minutes</td><td>5 minutes to 22 minutes</td></tr>
+<tr><td>Sep 2024</td><td>o1-preview</td><td>20 minutes</td><td>12 minutes to 33 minutes</td></tr>
+<tr><td>Oct 2024</td><td>Claude 3.5 Sonnet (new)</td><td>21 minutes</td><td>10 minutes to 41 minutes</td></tr>
+<tr><td>Dec 2024</td><td>o1</td><td>39 minutes</td><td>21 minutes to 65 minutes</td></tr>
+<tr><td>Feb 2025</td><td>Claude 3.7 Sonnet</td><td>60 minutes</td><td>33 minutes to 1.7 hours</td></tr>
+<tr><td>Apr 2025</td><td>o3</td><td>2 hours</td><td>75 minutes to 3.2 hours</td></tr>
+<tr><td>Aug 2025</td><td>GPT-5</td><td>3.4 hours</td><td>1.9 hours to 6.8 hours</td></tr>
+<tr><td>Nov 2025</td><td>Gemini 3 Pro</td><td>3.7 hours</td><td>2.3 hours to 6.3 hours</td></tr>
+<tr><td>Nov 2025</td><td>Claude Opus 4.5</td><td>4.9 hours</td><td>2.7 hours to 10.4 hours</td></tr>
+<tr><td>Dec 2025</td><td>GPT-5.2</td><td>5.9 hours</td><td>3.3 hours to 13.6 hours</td></tr>
+<tr><td>Feb 2026</td><td>Claude Opus 4.6</td><td>12 hours</td><td>5.3 hours to 60.6 hours</td></tr>
+<tr><td>Apr 2026</td><td>Claude Mythos Preview</td><td>17.4 hours (unreliable)</td><td>8.5 hours to 55.1 hours</td></tr>
+</tbody></table></details>
+<script>
+(() => {
+  const root = document.getElementById("thz-{{ .Ordinal }}"), $ = (s) => root.querySelector(s);
+  const data = [["2022-03-15", "GPT-3.5", 0.6, 0.26, 1.12], ["2023-03-14", "GPT-4", 3.99, 1.93, 8.0], ["2023-11-06", "GPT-4 Turbo", 4.04, 1.87, 8.44], ["2024-05-13", "GPT-4o", 6.99, 4.0, 12.91], ["2024-06-20", "Claude 3.5 Sonnet", 11.4, 5.49, 22.38], ["2024-09-12", "o1-preview", 20.33, 11.72, 33.38], ["2024-10-22", "Claude 3.5 Sonnet (new)", 20.52, 10.14, 40.82], ["2024-12-05", "o1", 38.83, 21.16, 64.95], ["2025-02-24", "Claude 3.7 Sonnet", 60.39, 33.01, 104.23], ["2025-04-16", "o3", 119.73, 74.62, 190.94], ["2025-08-07", "GPT-5", 203.01, 112.64, 405.55], ["2025-11-18", "Gemini 3 Pro", 224.33, 139.57, 379.24], ["2025-11-24", "Claude Opus 4.5", 292.99, 161.72, 623.7], ["2025-12-11", "GPT-5.2", 352.25, 198.07, 815.18], ["2026-02-05", "Claude Opus 4.6", 718.81, 316.69, 3633.79], ["2026-04-07", "Claude Mythos Preview", 1044.78, 508.88, 3304.26]].map(([d, name, v, lo, hi]) => ({ t: Date.parse(d), name, v, lo, hi }));
+  const plot = $(".thz-plot"), t0 = Date.UTC(2022, 0, 1), t1 = Date.UTC(2026, 6, 1);
+  let scale = "lin", sel = data.length - 2, W = 0, pts = [];
+  const len = (m) => m < 1 ? Math.round(m * 60) + " seconds" : m < 90 ? Math.round(m) + (Math.round(m) === 1 ? " minute" : " minutes") : +(m / 60).toFixed(1) + " hours";
+  const month = (t) => new Date(t).toLocaleDateString("en", { month: "long", year: "numeric", timeZone: "UTC" });
+  const LIN = [[0, "0"], [240, "4 h"], [480, "8 h"], [720, "12 h"], [960, "16 h"]];
+  const LOG = [[1, "1 min"], [5, "5 min"], [20, "20 min"], [60, "1 h"], [240, "4 h"], [960, "16 h"]];
+  function draw() {
+    W = plot.clientWidth; if (!W) return;
+    const H = W < 500 ? 300 : 360, L = 50, R = W - 14, T = 14, B = H - 28, top = 1200, a = Math.log(.3), b = Math.log(top);
+    const x = (t) => L + (R - L) * (t - t0) / (t1 - t0);
+    const y = (m) => scale === "lin" ? B - (B - T) * m / top : B - (B - T) * (Math.log(m) - a) / (b - a);
+    pts = data.map((d) => [x(d.t), y(d.v)]);
+    let s = `<svg height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true">`;
+    for (const [m, l] of scale === "lin" ? LIN : LOG)
+      s += `<path d="M${L} ${y(m)}H${R}" stroke="currentColor" stroke-opacity=".15"/><text x="${L - 8}" y="${y(m) + 4}" text-anchor="end">${l}</text>`;
+    for (let i = 2022; i < 2027; i++) s += `<text x="${x(Date.UTC(i, 0, 1))}" y="${H - 6}">${i}</text>`;
+    const cg = x(Date.UTC(2022, 10, 30));
+    s += `<path d="M${cg} ${T}V${B}" stroke="currentColor" stroke-opacity=".55" stroke-dasharray="3 5"/><text class="n" x="${cg + 8}" y="${T + 12}">ChatGPT launches</text><text x="${cg + 8}" y="${T + 29}">November 2022</text>`;
+    const last = pts.length - 1, line = (p) => "M" + p.map((q) => q.join(" ")).join("L");
+    s += `<path d="${line(pts.slice(0, last))}" fill="none" stroke="var(--c)" stroke-width="2.5" stroke-linejoin="round"/>`;
+    s += `<path d="${line(pts.slice(last - 1))}" fill="none" stroke="var(--c)" stroke-width="2.5" stroke-dasharray="4 5"/>`;
+    s += `<path d="M${pts[sel][0]} ${T}V${B}" stroke="currentColor" stroke-opacity=".4"/>`;
+    pts.forEach(([px, py], i) => {
+      const on = i === sel, open = data[i].v > 960;
+      s += `<circle cx="${px}" cy="${py}" r="${on ? 8 : 4.5}" fill="${open ? "rgb(var(--color-neutral,255,255,255))" : "var(--c)"}" stroke="${open ? "var(--c)" : on ? "currentColor" : "none"}" stroke-width="2.5"/>`;
+    });
+    const end = pts[sel][0] > L + 170;
+    s += `<text class="n" x="${pts[sel][0] + (end ? -14 : 14)}" y="${pts[sel][1] - 10}" text-anchor="${end ? "end" : "start"}">${data[sel].name}</text>`;
+    plot.innerHTML = s + "</svg>";
+    const d = data[sel];
+    $(".thz-who").textContent = `${d.name}, ${month(d.t)}`;
+    $(".thz-val").textContent = len(d.v);
+    $(".thz-rng").textContent = d.v > 960 ? "METR calls results past 16 hours unreliable" : `could be anywhere from ${len(d.lo)} to ${len(d.hi)}`;
+  }
+  const pick = (i) => { i = Math.max(0, Math.min(data.length - 1, i)); if (i !== sel) { sel = i; draw(); } };
+  const at = (e) => {
+    const r = plot.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    let best = 0, bd = Infinity;
+    pts.forEach(([px, py], i) => { const q = Math.abs(px - mx) + Math.abs(py - my) * .15; if (q < bd) { bd = q; best = i; } });
+    pick(best);
+  };
+  plot.addEventListener("pointermove", at);
+  plot.addEventListener("pointerdown", at);
+  plot.addEventListener("keydown", (e) => {
+    const k = { ArrowLeft: sel - 1, ArrowRight: sel + 1, Home: 0, End: data.length - 1 }[e.key];
+    if (k !== undefined) { e.preventDefault(); pick(k); }
+  });
+  root.querySelectorAll(".thz-sw button").forEach((btn) => btn.addEventListener("click", () => {
+    scale = btn.dataset.s;
+    root.querySelectorAll(".thz-sw button").forEach((o) => o.setAttribute("aria-pressed", o === btn));
+    draw();
+  }));
+  $(".thz-ui").hidden = false;
+  new ResizeObserver(() => { if (plot.clientWidth !== W) draw(); }).observe(plot);
+  draw();
+})();
+</script>
+</figure>
