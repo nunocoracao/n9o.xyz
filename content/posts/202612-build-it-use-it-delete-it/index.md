@@ -20,6 +20,8 @@ The chart stops in April because the models outgrew the test. METR says they had
 
 The models did not stop. This month brought [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) and [Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). On Terminal-Bench 4.1, a newer and harder test, they solve [67.3% and 73.0%](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) of the tasks. Those numbers come from Anthropic, which makes one of the two.
 
+Most of the software I need is much smaller than what those tests measure. So I started to ask for it.
+
 ## I stopped using my health apps
 
 I was tracking my health goals across several apps, among them Zero for fasting and MyFitnessPal for food. For the way I used them, they were counters with a nice interface. And they kept nagging me, with ads or with one more subscription. In the US App Store, a year of Zero Plus is [listed at $69.99](https://apps.apple.com/us/app/zero-fasting-food-tracker/id1168348542) and a year of MyFitnessPal Premium [at $79.99](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718), with *“ad-free logging”* as one of the things you pay for.
@@ -36,7 +38,7 @@ The first commit was on December 23. Five days later it tracks fasting, water, e
 
 When I want something new, I send a message on Telegram to [Watchfire](https://watchfire.io), the tool I build to manage coding agent sessions, and an agent builds it. I wanted rest days that don't break my streak. Now I have them. With the old apps, that would have been a feature request, and then a wait.
 
-I have already stopped using two or three apps. None of them got worse. Mine fits me better, because it only has to fit me.
+I have already stopped using two or three apps. Mine fits me better, because it only has to fit me.
 
 When I needed a tool, I used to ask which one to buy. Now I first ask whether I can just have it built. The finished program used to be the expensive part. Now it is the output, and I see that happening in three ways.
 
@@ -134,7 +136,7 @@ The model companies will take some of these layers. Claude's widgets already bui
 
 ## What is worth making
 
-No one really knows. All of that is about products. But when making something is expensive, it needs a reason that pays for it: customers, a market, a plan. When it is easy, the reason can be anything.
+All of that is about products. But when making something is expensive, it needs a reason that pays for it: customers, a market, a plan. When it is easy, the reason can be anything.
 
 It can be art. I like my creatures, and I would keep making them even if nobody ever plays the game. It can be a way to say something that you never had the skills to say. It can be something to share, like [the AI companion I built with my daughter]({{< ref "posts/202601-building-eva" >}}). And it can be help. A model of the Earth is a terrible business and a very good answer to a question from your kid. Blowfish is free, and other people build their own place on the internet with it.
 
@@ -142,6 +144,6 @@ None of these would survive a business plan, and they don't have to anymore. If 
 
 If I had to make a prediction, it is that the software industry is about to change a lot, and soon. A few big winners will own the expensive parts, like the models and the cloud. Around them there will be far more small tools, made by far more people. And the apps in the middle, the ones that are mostly an interface, will have a hard time.
 
-What should you do about it? I don't know. This is both the most exciting and the most existential moment I have worked in. My own approach is to stay curious, learn the tools and try things.
+What should you do about it? I don't know. It is exciting and existential at the same time, often on the same day. What works for me is to stay curious, learn the tools and try things.
 
-So build it, use it, delete it. And have some fun along the way.
+So build it, use it, delete it. And if you can't bring yourself to delete it, you probably made something worth keeping.
