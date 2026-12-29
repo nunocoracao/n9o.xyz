@@ -316,6 +316,11 @@ td {
     100% { background-position: -200% 0; }
 }
 
+/* No divider between the homepage header and Highlights. */
+article:has(~ * > #highlights-section) {
+  border-bottom: 0;
+}
+
 /* Highlights bento. Text sits on the image, so tiles stay dark in both modes. */
 .highlights-bento {
     display: grid;

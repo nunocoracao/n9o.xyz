@@ -28,7 +28,7 @@
     id="highlights-section"
     data-count="{{ $count }}"
     data-age-exponent="{{ $ageExponent }}">
-    <h2 class="mt-8 text-2xl font-extrabold mb-10">{{ i18n "highlights" | default "Highlights" }}</h2>
+    <h2 class="sr-only">{{ i18n "highlights" | default "Highlights" }}</h2>
     <div id="highlights-grid" class="highlights-bento">
       {{ range seq $skeletonCount }}
         <div class="highlights-skeleton" aria-hidden="true">
