@@ -1,7 +1,7 @@
 ---
 title: "2026: A Year in Review"
-summary: "2025 was a year of rebuilding. 2026 was a year of building - a new job, 30 projects in 30 days, a tool that builds itself, the biggest Blowfish release so far, and a small team of AI agents that lives in a box on my desk."
-description: "2025 was a year of rebuilding. 2026 was a year of building - a new job, 30 projects in 30 days, a tool that builds itself, the biggest Blowfish release so far, and a small team of AI agents that lives in a box on my desk."
+summary: "2025 was a year of rebuilding. 2026 was a year of building, and of leaving things behind - a new job after four years, 30 projects in 30 days, the biggest Blowfish release so far, and an AI I turned off before I built the next ones."
+description: "2025 was a year of rebuilding. 2026 was a year of building, and of leaving things behind - a new job after four years, 30 projects in 30 days, the biggest Blowfish release so far, and an AI I turned off before I built the next ones."
 categories: ["Opinion"]
 tags: ["year-in-review", "personal", "elastic", "docker", "blowfish", "watchfire", "open-source", "ai"]
 date: 2027-01-01
@@ -9,9 +9,11 @@ draft: true
 alt: "Seen from behind, a man and a young girl walk hand in hand down a country road on a bright morning, with three small robots walking beside them."
 ---
 
-A year ago I [wrote](/posts/202601-year-review/) that 2025 was a year of rebuilding. 2026 was a year of building.
+A year ago I [wrote](/posts/202601-year-review/) that 2025 was a year of rebuilding. 2026 was a year of building, and I got a lot done. But when I look back at it, what I see most are the transitions.
 
-I changed jobs. I shipped 30 projects in 30 days. I started a tool to manage coding agents, and it now builds itself. I lived with an AI, turned her off, and now I have seven. And my daughter's robot friend moved into a home of her own.
+I left Docker after four years and started again at Elastic. I went from approving every step an agent took to building a tool that manages their sessions. I turned off one AI and ended up with seven. My daughter's robot friend moved into a home of her own. I stopped mentoring, and I started writing fiction.
+
+A lot of what I started this year began with something I had to leave.
 
 ## From Docker to Elastic
 
@@ -21,7 +23,7 @@ Then, after four years, I left. In July I joined [Elastic](https://www.elastic.c
 
 It has been fast, exciting and challenging, all at the same time. We have already launched it as a [tech preview](https://www.elastic.co/observability-labs/blog/elastic-nightshift-ai-sre-alert-investigation) on Elastic's serverless platform.
 
-Before that, I spent the first months of the year turning Claude Code into the place where I do product work. It became a series in four chapters: [the setup](/posts/202601-claude-code-pm/), [data](/posts/202602-claude-code-pm-2/), [everything else](/posts/202603-claude-code-pm-3/), and [a second brain](/posts/202603-claude-code-pm-4/).
+Before that, I spent the first months of the year turning Claude Code into the place where I do product work. It became a [series in four chapters](#writing).
 
 ## 30 days, 30 projects
 
@@ -35,9 +37,11 @@ The lines of code are the least interesting part. What stayed with me is that th
 
 At the start of the year I had five projects open in three terminal windows, each with an agent waiting for me to approve something. The agents were doing great work. I was the slow piece.
 
-So I built [Watchfire](https://watchfire.io), an open-source tool to run coding agents across projects. The first release was on March 3. By December it had reached [version 11](https://watchfire.io/blog/2026-12-05-hearth-11-0-many-agents-one-fire), after 41 releases, and it can run up to 16 agents side by side.
+So I built [Watchfire](https://watchfire.io), an open-source tool to run coding agents across projects. The first release was on March 3. By the end of December it had reached [version 12](https://watchfire.io/blog/2026-12-30-crucible-12-0-work-that-passed), after 42 releases, and it can run up to 16 agents side by side.
 
 {{< github repo="watchfire-io/watchfire" >}}
+
+Version 12 came out on December 30. Before it, Watchfire merged a task because the agent said it was finished. Now it can run the tests first, give the agent up to three attempts to fix what fails, and leave the task for me if it still doesn't pass. The rest of the run goes on without it.
 
 Most of Watchfire is now [built by Watchfire](/posts/202607-watchfire/). It has 62 stars, so nobody could call it a hit. But I use it, and it is how I build most things now.
 
@@ -49,12 +53,12 @@ Most of Watchfire is now [built by Watchfire](/posts/202607-watchfire/). It has 
 
 ### By the Numbers
 
-- **2,970 stars** on GitHub, up from about 2,600
-- **761 forks**, up from 660
-- **311 contributors**
-- **28 releases**, up from 17 in 2025
-- **337 merged pull requests**, down from 431
-- **11,200 downloads** of [Blowfish Tools](https://www.npmjs.com/package/blowfish-tools), up from 7,900
+- **2,973 stars** on GitHub, up from about 2,600
+- **763 forks**, up from 660
+- **312 contributors**
+- **29 releases**, up from 17 in 2025
+- **346 merged pull requests**, down from 431
+- **11,500 downloads** of [Blowfish Tools](https://www.npmjs.com/package/blowfish-tools), up from 7,900
 
 ### Version 3
 
@@ -62,7 +66,7 @@ In August we released [Blowfish v3](https://github.com/nunocoracao/blowfish/rele
 
 ## Donna, and then the rest of the week
 
-In February I gave an AI an old MacBook, a Bluesky account, $300 to lose on prediction markets, and a name: Donna. She was better at social media than I am, and she lost about a third of the money.
+In February I gave an AI an old MacBook, a Bluesky account, $300 to lose on prediction markets, and a name: Donna. She was better at social media than I am, and she lost about a third of the money. In March I let her [write a post here](/posts/202603-donna-first-post/), about whatever she wanted.
 
 Then Anthropic changed how its subscriptions could be used, overnight, and she stopped being affordable. In May I [closed the laptop](/posts/202607-donna/). The technology worked. The ground it stood on was not mine.
 
@@ -85,8 +89,12 @@ Of everything in this post, that is the part I keep telling people about.
 I published more than 50 posts, and 32 of them were the 30 days. The ones I would send to a friend:
 
 - **[AI 101](/posts/202601-ai-101-guide/)** - all of this explained from the start, for people who don't work in tech.
+- **PMing with Claude Code** - how I moved my product work into a terminal, in four chapters: [the setup](/posts/202601-claude-code-pm/), [data](/posts/202602-claude-code-pm-2/), [god mode](/posts/202603-claude-code-pm-3/) and [a second brain](/posts/202603-claude-code-pm-4/).
+- **[The Lobster That Broke GitHub](/posts/202602-steipete-openclaw-openai/)** - the story of OpenClaw: how Peter Steinberger went from burnout to building an AI agent the internet went crazy for, and then to OpenAI.
+- **[The Linux Foundation Takes On AI Tokenomics](/posts/202608-tokenomics-foundation/)** - everyone gets a bill for AI, and nobody agrees on how to tell what it was worth.
 - **[The Noise-to-Value Ratio](/posts/202609-noise-to-value-ratio/)** - AI made it free to produce things. Reading them still costs the same.
 - **[Netflix Taught Us to Binge](/posts/202609-binge-by-the-minute/)** - I clicked on a silly ad and followed the money.
+- **[When Brooms Make More (and Better) Brooms](/posts/202612-when-brooms-make-better-brooms/)** - AI is starting to help build the next AI, explained with Mickey Mouse and a broom.
 - **[Build It, Use It, Delete It](/posts/202612-build-it-use-it-delete-it/)** - why I stopped using some of my apps and had my own built.
 
 In December I also started publishing fiction. [Eden](https://stories.n9o.xyz/eden/) is set in 2126, when almost everyone lives inside a game and Kevin is paid to file its bugs. Two chapters are out.
