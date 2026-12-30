@@ -90,7 +90,7 @@ Man könnte sagen, das ist alles Kleinkram für mich und meine Familie. Also hie
 
 {{< github repo="nunocoracao/blowfish" >}}
 
-Außerdem arbeite ich an Version 12 von Watchfire, und die entsteht komplett mit Watchfire: Agenten schreiben die neue Version in Sitzungen, die die aktuelle Version verwaltet. Die größte Änderung ist, dass fertige Arbeit geprüft wird, bevor sie übernommen wird. Schlägt ein Test fehl, bekommt der Agent den Fehler und bis zu drei Versuche, ihn zu beheben, und wenn er es dann immer noch nicht schafft, wartet die Aufgabe auf mich. Dazu kommen ein gemeinsamer Posteingang für alles, was meine Aufmerksamkeit braucht, eine Seite, auf der ich Änderungen prüfe und dem Agenten Kommentare zurückschicke, und Läufe, die nach einem Absturz oder einem Nutzungslimit dort weitermachen, wo sie waren.
+Außerdem habe ich gerade [Version 12 von Watchfire](https://watchfire.io/blog/2026-12-30-crucible-12-0-work-that-passed) veröffentlicht, und die ist komplett mit Watchfire entstanden: Agenten haben sie in Sitzungen geschrieben, die die vorherige Version verwaltet hat. Die größte Änderung ist, dass fertige Arbeit jetzt geprüft werden kann, bevor sie übernommen wird. Schlägt ein Test fehl, bekommt der Agent den Fehler und bis zu drei Versuche, ihn zu beheben, und wenn er es dann immer noch nicht schafft, wartet die Aufgabe auf mich. Dazu kommen ein gemeinsamer Posteingang für alles, was meine Aufmerksamkeit braucht, eine Seite, auf der ich Änderungen prüfe und dem Agenten Kommentare zurückschicke, und Läufe, die nach einem Absturz oder einem Nutzungslimit dort weitermachen, wo sie waren.
 
 {{< github repo="watchfire-io/watchfire" >}}
 

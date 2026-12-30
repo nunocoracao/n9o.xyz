@@ -90,7 +90,7 @@ You could say that all of this is small stuff, for me and my family. So here is 
 
 {{< github repo="nunocoracao/blowfish" >}}
 
-I am also working on version 12 of Watchfire, and it is being built entirely with Watchfire: agents write the new version in sessions that the current version manages. The biggest change is that finished work gets checked before it lands. If a test fails, the agent gets the error and up to three tries to fix it, and if it still can't, the task waits for me. There is also one inbox for everything that needs my attention, a page to review the changes and send comments back to the agent, and runs that pick up where they were after a crash or a usage limit.
+I also just released [version 12 of Watchfire](https://watchfire.io/blog/2026-12-30-crucible-12-0-work-that-passed), and it was built entirely with Watchfire: agents wrote it in sessions that the previous version managed. The biggest change is that finished work can now be checked before it lands. If a test fails, the agent gets the error and up to three tries to fix it, and if it still can't, the task waits for me. There is also one inbox for everything that needs my attention, a page to review the changes and send comments back to the agent, and runs that pick up where they were after a crash or a usage limit.
 
 {{< github repo="watchfire-io/watchfire" >}}
 

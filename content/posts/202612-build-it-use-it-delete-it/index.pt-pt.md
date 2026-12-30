@@ -90,7 +90,7 @@ O [Blowfish](https://blowfish.page), o meu tema open source para sites, tem [qua
 
 {{< github repo="nunocoracao/blowfish" >}}
 
-Também estou a trabalhar na versão 12 do Watchfire, que está a ser construída inteiramente com o Watchfire: os agentes escrevem a nova versão em sessões que a versão atual gere. A maior mudança é que o trabalho terminado é verificado antes de ser integrado. Se um teste falhar, o agente recebe o erro e tem até três tentativas para o corrigir, e se mesmo assim não conseguir, a tarefa fica à minha espera. Há também uma caixa de entrada única para tudo o que precisa da minha atenção, uma página para rever as alterações e devolver comentários ao agente, e execuções que retomam onde estavam depois de uma falha ou de um limite de utilização.
+Também acabei de lançar a [versão 12 do Watchfire](https://watchfire.io/blog/2026-12-30-crucible-12-0-work-that-passed), que foi construída inteiramente com o Watchfire: os agentes escreveram-na em sessões que a versão anterior geria. A maior mudança é que o trabalho terminado pode agora ser verificado antes de ser integrado. Se um teste falhar, o agente recebe o erro e tem até três tentativas para o corrigir, e se mesmo assim não conseguir, a tarefa fica à minha espera. Há também uma caixa de entrada única para tudo o que precisa da minha atenção, uma página para rever as alterações e devolver comentários ao agente, e execuções que retomam onde estavam depois de uma falha ou de um limite de utilização.
 
 {{< github repo="watchfire-io/watchfire" >}}
 
