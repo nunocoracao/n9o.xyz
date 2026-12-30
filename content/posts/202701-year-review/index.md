@@ -54,15 +54,17 @@ Most of Watchfire is now [built by Watchfire](/posts/202607-watchfire/). It has 
 ### By the Numbers
 
 - **2,973 stars** on GitHub, up from about 2,600
-- **763 forks**, up from 660
+- **762 forks**, up from 660
 - **312 contributors**
-- **29 releases**, up from 17 in 2025
-- **346 merged pull requests**, down from 431
+- **30 releases**, up from 17 in 2025
+- **357 merged pull requests**, down from 431
 - **11,500 downloads** of [Blowfish Tools](https://www.npmjs.com/package/blowfish-tools), up from 7,900
 
 ### Version 3
 
 In August we released [Blowfish v3](https://github.com/nunocoracao/blowfish/releases/tag/v3.0.0), the biggest one in its history. It has a new look, a landing page layout, new shortcodes and better accessibility. It also comes with a skill that teaches coding agents how to build a site with it. Everything new is optional, so existing sites kept looking the way they did.
+
+By the end of December it had reached [version 3.17](/posts/202612-blowfish-v3-17/). The larger update came two days earlier: [3.16](/posts/202612-blowfish-v3-16/) brought faster pages, new layouts and a rebuilt gallery. 3.17 is a smaller one, with fixes and a header that is easier to use with a screen reader or a keyboard.
 
 ## Donna, and then the rest of the week
 
